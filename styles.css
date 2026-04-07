@@ -704,7 +704,7 @@ body.sticky-visible .top-nav { top: var(--sticky-h); }
 .cta-contact__right select {
   padding: .65rem .9rem; border: 1px solid rgba(255,255,255,.2);
   border-radius: var(--radius); background: rgba(255,255,255,.08);
-  color: #fff; font-size: .88rem; outline: none;
+   font-size: .88rem; outline: none;
   transition: border-color .2s;
 }
 .cta-contact__right input::placeholder { color: rgba(255,255,255,.45); }
